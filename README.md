@@ -1,5 +1,5 @@
 # Canny Edge Detection with CUDA
-
+## Developed by: Renick Fabian Rajesh
 ## Overview
 This project implements a Canny edge detection algorithm using CUDA to leverage the parallel processing capabilities of GPUs. The application reads grayscale images from a specified input directory, processes them using a CUDA kernel, and outputs the results to a specified output directory. This implementation aims to enhance the performance of edge detection tasks, particularly for large image datasets.
 
